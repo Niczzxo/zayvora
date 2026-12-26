@@ -68,7 +68,7 @@ The client uses **Feature-Sliced Design (FSD)**.
 ### Install
 
 ```bash
-git clone https://github.com/Nashiuz-Zaman/lumora-client.git
+git clone https://github.com/Niczzxo/lumora-client.git
 cd lumora-client
 npm install
 ```
@@ -108,7 +108,7 @@ npm start         # Start the production build
 
 ## Author
 
-Developed by **Nashiuz Zaman**
+Developed by **RIYAZUL ISLAM**
 
 ## License
 
