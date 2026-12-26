@@ -15,7 +15,7 @@ interface ILeftColumnProps {
 }
 
 export const LeftColumnContent = ({
-  heading = "LUMORA",
+  heading = "ZAYVORA",
   subtitle = "A modern, clean e-commerce shop for top brands",
   images,
   className = "",

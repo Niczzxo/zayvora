@@ -23,7 +23,7 @@ export async function generateMetadata(props: {
 
   if (!result || "isError" in result) {
     return {
-      title: "Product Not Found - Lumora",
+      title: "Product Not Found - Zayvora",
       description: "The product you are looking for could not be found.",
     };
   }

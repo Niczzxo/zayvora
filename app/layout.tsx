@@ -12,21 +12,21 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Lumora | Products from top brands all in one place for you",
+  title: "Zayvora | Products from top brands all in one place for you",
   description:
     "A modern full-stack eCommerce platform built with Next.js, Express, MongoDB and TypeScript.",
   openGraph: {
-    title: "Lumora | Products from top brands all in one place for you",
+    title: "Zayvora | Products from top brands all in one place for you",
     description:
       "A modern full-stack eCommerce platform built with Next.js, Express, MongoDB and TypeScript.",
-    url: "https://lumora-client.vercel.app/",
-    siteName: "Lumora",
+    url: "https://zayvora-client.vercel.app/",
+    siteName: "Zayvora",
     images: [
       {
-        url: "https://lumora-client.vercel.app/og-image.webp",
+        url: "https://zayvora-client.vercel.app/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Lumora OG Image",
+        alt: "Zayvora OG Image",
       },
     ],
     locale: "en_US",
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lumora | Products from top brands all in one place for you",
+    title: "Zayvora | Products from top brands all in one place for you",
     description: "A modern full-stack eCommerce platform.",
-    images: ["https://lumora-client.vercel.app/og-image.webp"],
+    images: ["https://zayvora-client.vercel.app/og-image.webp"],
   },
 };
 

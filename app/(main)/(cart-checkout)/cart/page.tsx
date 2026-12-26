@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CartPage } from "@/_pages/cart";
 
 export const metadata: Metadata = {
-  title: "Your Cart - Lumora.com",
+  title: "Your Cart - Zayvora.com",
 };
 
 const CartRoute = () => <CartPage />;

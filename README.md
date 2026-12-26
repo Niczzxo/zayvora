@@ -1,6 +1,6 @@
-# Lumora
+# Zayvora
 
-Lumora is a full-stack eCommerce platform for shopping, order management,
+Zayvora is a full-stack eCommerce platform for shopping, order management,
 returns, payments, coupons, product collections, and administration.
 
 This repository contains the **Next.js client**. The server is maintained in
@@ -62,7 +62,7 @@ The client uses **Feature-Sliced Design (FSD)**.
 
 - Node.js 20 or newer
 - npm
-- Access to a running Lumora API server
+- Access to a running Zayvora API server
 - Firebase project credentials for social authentication
 
 ### Install

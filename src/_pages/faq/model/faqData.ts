@@ -2,11 +2,11 @@ import type { IFAQ } from "./types";
 
 export const faqData = [
   {
-    question: "What is Lumora Mart?",
+    question: "What is Zayvora?",
     answer: [
       {
         type: "text",
-        text: "Lumora Mart is your trusted destination for modern, high-quality products delivered with care. We specialize in lifestyle and tech essentials designed for everyday convenience.",
+        text: "Zayvora is your trusted destination for modern, high-quality products delivered with care. We specialize in lifestyle and tech essentials designed for everyday convenience.",
       },
     ],
   },
@@ -46,7 +46,7 @@ export const faqData = [
     answer: [
       {
         type: "text",
-        text: "Currently, Lumora Mart ships only within select regions. We’re working on expanding international shipping soon.",
+        text: "Currently, Zayvora ships only within select regions. We’re working on expanding international shipping soon.",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const faqData = [
     ],
   },
   {
-    question: "Do Lumora Mart products come with a warranty?",
+    question: "Do Zayvora products come with a warranty?",
     answer: [
       {
         type: "text",
@@ -82,7 +82,7 @@ export const faqData = [
     ],
   },
   {
-    question: "Does Lumora Mart offer gift cards?",
+    question: "Does Zayvora offer gift cards?",
     answer: [
       {
         type: "text",

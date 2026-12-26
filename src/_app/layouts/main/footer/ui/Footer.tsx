@@ -128,7 +128,7 @@ export const Footer = () => {
 
         {/* BOTTOM BAR */}
         <div className="border-t border-white/5 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-400">
-          <p>© {year} Lumora. Developed by RIYAZUL ISLAM</p>
+          <p>© {year} Zayvora. Developed by RIYAZUL ISLAM</p>
 
           <div className="flex gap-6">
             <Link href="/#" className="hover:text-white">

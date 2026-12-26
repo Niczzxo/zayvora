@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { ConfirmationEmailSentPage } from "@/_pages/confirmation-email-sent";
 
 export const metadata: Metadata = {
-  title: "Confirmation Email Sent | Lumora",
+  title: "Confirmation Email Sent | Zayvora",
 };
 
 const ConfirmationEmailSentRoute = () => {
