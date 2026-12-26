@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 
 interface ICompanyLogoBtnProps {
@@ -12,7 +13,19 @@ export const CompanyLogoBtn = ({
   isBgDark = false,
 }: ICompanyLogoBtnProps) => {
   return (
-    <Link href="/" className={`inline-block text-2xl ${className}`}>
+    <Link
+      href="/"
+      aria-label="Zayvora home"
+      className={`inline-flex items-center gap-2 text-2xl ${className}`}
+    >
+      <Image
+        src="/logos/website/zayvora-logo.png"
+        alt="Zayvora logo"
+        width={40}
+        height={40}
+        priority
+        className="h-8 w-8 shrink-0 rounded-lg object-contain sm:h-10 sm:w-10"
+      />
       <p
         className={`${
           isBgDark
