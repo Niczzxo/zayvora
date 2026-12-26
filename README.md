@@ -68,8 +68,8 @@ The client uses **Feature-Sliced Design (FSD)**.
 ### Install
 
 ```bash
-git clone https://github.com/Niczzxo/lumora-client.git
-cd lumora-client
+git clone https://github.com/Niczzxo/zayvora.git
+cd zayvora
 npm install
 ```
 
