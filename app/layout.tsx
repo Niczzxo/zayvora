@@ -47,9 +47,10 @@ export default async function RootLayout({
 }>) {
   const result = await fetchCategoryTree();
 
-  if (!result || "isError" in result) {
-    throw new Error("Categories loading error");
-  }
+  // Graceful fallback: site must render even if API server is unavailable
+  // (e.g. placeholder NEXT_PUBLIC_SERVER during first deploy).
+  const categoryTree =
+    result && !("isError" in result) ? result.categoryTree ?? [] : [];
 
   return (
     <html lang="en">
@@ -57,7 +58,7 @@ export default async function RootLayout({
         className={`${inter.className} ${inter.variable}`}
         suppressHydrationWarning
       >
-        <AppProviders categoryTree={result.categoryTree}>
+        <AppProviders categoryTree={categoryTree}>
           {children}
         </AppProviders>
       </body>

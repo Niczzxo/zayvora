@@ -28,6 +28,7 @@ export const fetchProductForCustomer = catchAsyncServer(
 
     const res = await fetch(url, {
       next: { revalidate: 18000 },
+    signal: AbortSignal.timeout(8000),
     });
 
     if (!res.ok) throw new Error("Failed to fetch product data");

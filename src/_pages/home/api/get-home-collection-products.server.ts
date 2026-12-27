@@ -10,7 +10,7 @@ export const getHomeCollectionProducts = catchAsyncServer(
     const apiUrl = getBaseApiUrl();
     const res = await fetch(
       `${apiUrl}/products/product-collection/${collectionSlug}`,
-      { next: { revalidate: 120 } }
+      { next: { revalidate: 120 }, signal: AbortSignal.timeout(8000) }
     );
 
     if (!res.ok)

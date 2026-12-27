@@ -15,6 +15,7 @@ export const fetchRelatedProductsForCustomer = catchAsyncServer(
 
     const res = await fetch(url, {
       next: { revalidate: 0 },
+    signal: AbortSignal.timeout(8000),
     });
 
     if (!res.ok) throw new Error("Failed to fetch related products");

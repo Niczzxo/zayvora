@@ -5,7 +5,9 @@ import { getBaseApiUrl } from "@/shared/api/getBaseApiUrl";
 
 export const fetchAllProductCollections = catchAsyncServer(async () => {
   const apiUrl = getBaseApiUrl();
-  const res = await fetch(`${apiUrl}/product-collections`);
+  const res = await fetch(`${apiUrl}/product-collections`, {
+    signal: AbortSignal.timeout(8000),
+  });
 
   if (!res.ok) throw new Error("Failed to fetch product collections");
 

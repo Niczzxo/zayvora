@@ -9,7 +9,8 @@ export const fetchMegaMenuData = catchAsyncServer(async () => {
     next: {
       revalidate: 172800, // 2 days
     },
-  });
+  signal: AbortSignal.timeout(8000),
+    });
 
   if (!res.ok) throw new Error("Failed to fetch mega menu data");
 
